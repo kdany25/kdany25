@@ -31,6 +31,7 @@ Most of my professional code lives in private repositories. These are systems I 
 
 | System | What it does |
 | --- | --- |
+| **RAC Flight Data Hub** | Flight data integration platform: ingests airport operational data, keeps an immutable, point-in-time change history, runs rule-based data-quality checks and serves other systems through a versioned, OpenAPI-documented REST API with a change feed and field-level access control |
 | **KIA Pulse** | Airport operations coordination platform: incident workflow with SLA escalation, real-time dashboards, shift handover and automated reporting, secured with two-factor authentication and a tamper-evident audit trail |
 | **ADP–AVP** | Airside driving and vehicle permit system: online applications, multi-stage approvals, payment verification, QR-coded badges and training certificates |
 | **RAC Metrics** | Enterprise operations platform: a Tickets service desk with SLA tracking, project and procurement trackers, finance reports, inspections and executive dashboards, with single sign-on to the company ERP |
@@ -47,8 +48,8 @@ The airport systems are built mainly with Laravel, React and TypeScript, React N
 | --- | --- |
 | Languages | TypeScript, JavaScript, PHP, Python, Java, SQL |
 | Backend and APIs | Laravel, Node.js, NestJS, Express, Spring Boot, REST, GraphQL, SOAP, WebSockets |
-| Frontend and mobile | React, Next.js, Inertia.js, Vue.js, React Native, Expo, Tailwind CSS |
-| Data | PostgreSQL, MariaDB, MySQL, SQL Server, Redis, data modelling, ETL |
+| Frontend and mobile | React, Next.js, Inertia.js, Livewire, Vue.js, React Native, Expo, Tailwind CSS |
+| Data | PostgreSQL, MariaDB, MySQL, SQL Server, Redis, data modelling, data integration, data quality, ETL |
 | Security | Single sign-on, multi-factor authentication, role-based access control, audit trails, OWASP |
 | Cloud and DevOps | Linux, Docker, AWS, Google Cloud, GitHub Actions, CI/CD |
 | Learning now | dbt, Airflow, Spark, RAG, AI agents, Terraform |
@@ -76,13 +77,6 @@ Full history on [LinkedIn](https://www.linkedin.com/in/dany-kabalisa-41ab55211/)
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kdany25&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" />
     <img src="https://streak-stats.demolab.com?user=kdany25&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=1A7F37&fire=1A7F37&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1A7F37&sideLabels=59636E&dates=59636E" alt="Dany Kabalisa's GitHub contribution streak" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdany25/kdany25/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/kdany25/kdany25/output/github-snake.svg" alt="Dany Kabalisa's contribution graph" />
   </picture>
 </p>
 
