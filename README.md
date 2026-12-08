@@ -70,6 +70,22 @@ Full history on [LinkedIn](https://www.linkedin.com/in/dany-kabalisa-41ab55211/)
 - Master's in Big Data Analytics (in progress), AUCA, 2026 – 2027
 - Bachelor's in Software Engineering, AUCA, 2017 – 2022
 
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kdany25&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" />
+    <img src="https://streak-stats.demolab.com?user=kdany25&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=1A7F37&fire=1A7F37&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1A7F37&sideLabels=59636E&dates=59636E" alt="Dany Kabalisa's GitHub contribution streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdany25/kdany25/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kdany25/kdany25/output/github-snake.svg" alt="Dany Kabalisa's contribution graph" />
+  </picture>
+</p>
+
 ## Let's connect
 
 I'm open to collaborating on data and AI engineering projects. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/dany-kabalisa-41ab55211/) or [email](mailto:kabadany25@gmail.com).
